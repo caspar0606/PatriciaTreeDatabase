@@ -1,0 +1,2 @@
+Bit Comparisons (min/avg/max): 19753 / 23227.53 / 27736
+Node Accesses  (min/avg/max): 1000 / 1000 / 1000
