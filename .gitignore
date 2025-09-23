@@ -1,0 +1,4 @@
+*.o          # Object files
+dict2        # Compiled executable (Patricia tree version)
+.DS_Store    # macOS Finder files
+*.log
