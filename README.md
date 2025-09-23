@@ -55,12 +55,16 @@ This project includes a **complexity report** and **benchmark results** comparin
 To build and run the project:
 
 # Build the linked list version
+```bash
 make dict2
 ./dict1 1 dataset.csv output.txt
+```
 
 # Build the Patricia tree version
+```bash
 make dict2
 ./dict2 2 dataset.csv output.txt
+```
 
 ## 🧪 Testing & Analysis
 
