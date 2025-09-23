@@ -35,18 +35,18 @@ This project includes a **complexity report** and **benchmark results** comparin
 ```text
 .
 ├── src/
-│   ├── dict1.c        # Linked list dictionary
 │   ├── dict2.c        # Patricia tree dictionary
-│   ├── dict.h         # Dictionary header
 │   ├── main.c         # Main driver
 │   └── ...
 ├── tests/
-│   ├── dataset_small.in
-│   ├── dataset_large.in
-│   ├── queries.in
-│   └── expected_outputs/
-├── complexity_report.pdf
-├── Makefile
+│   ├── dataset_15.in
+│   ├── dataset_1000.in
+│   ├── test15.in
+│   ├── test1000.in
+│   └── ...
+├── tests/
+    ├── complexity_report.pdf
+│   └── Results.xlsx
 └── README.md
 ```
 
